@@ -1,0 +1,10 @@
+<?php
+session_start();
+unset($_SESSION["lgAdmin"]);
+unset($_SESSION["UserAdmin"]);
+unset($_SESSION["hotenAdmin"]);
+unset($_SESSION["emailAdmin"]);
+session_destroy();
+header("location:dangnhapAdmin.php");
+exit();
+?>
